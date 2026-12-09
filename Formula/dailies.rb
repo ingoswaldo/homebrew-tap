@@ -5,8 +5,8 @@
 class Dailies < Formula
   desc "Running full-stack environment for every coding-agent session"
   homepage "https://github.com/ingoswaldo/dailies"
-  url "https://github.com/ingoswaldo/dailies/releases/download/v1.0.1/dailies-1.0.1-source.tar.gz"
-  sha256 "7b0698e69b89bde2f3efbd7c5ec6d67a8f5df00092426c7d2d7bb545370ebd08"
+  url "https://github.com/ingoswaldo/dailies/releases/download/v1.0.2/dailies-1.0.2-source.tar.gz"
+  sha256 "3b12e2edbae10c431829a22001407cdb31b2542219bf1d60a257b7cfa71022a6"
   license "MIT"
 
   livecheck do
