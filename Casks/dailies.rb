@@ -2,8 +2,8 @@
 # `scripts/release cask` fills in the version, the zip's checksum and the releases URL, and
 # the release workflow pushes the result to the tap's Casks/dailies.rb.
 cask "dailies" do
-  version "1.0.2"
-  sha256 "4d34b6e6445fe79900b294899521b2d67cc1845edf73be9c55a93395dc2c04d1"
+  version "1.1.0"
+  sha256 "6dce1bb686363094bce328cdc5888006fa3bcdcfbb5191e89640744d567f2a9c"
 
   url "https://github.com/ingoswaldo/dailies/releases/download/v#{version}/Dailies-#{version}.zip"
   name "Dailies"
